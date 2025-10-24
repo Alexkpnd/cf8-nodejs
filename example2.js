@@ -5,9 +5,9 @@ const port = 3000;
 
 const server = http.createServer((req, res) => {
     
-    if(req.url ==='/favicon.ico') {
-        return;
-    }
+    // if(req.url ==='/favicon.ico') {
+    //     return;
+    // }
     
     if(req) {
         console.log("A request");

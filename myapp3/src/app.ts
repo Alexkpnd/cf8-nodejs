@@ -1,0 +1,14 @@
+import express from 'express';
+
+const app = express();
+
+app.get('/',(req, res) => {
+    res.send("Hello World!")
+
+});
+
+
+const port = 3000;
+app.listen(port, ()=> {
+    return console.log("Server is up, running at port: ", port)
+})
